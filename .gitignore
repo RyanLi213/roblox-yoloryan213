@@ -1,0 +1,30 @@
+# Secrets: never commit environment files or keys (Roblox Open Cloud keys go in .env)
+.env
+.env.*
+!.env.example
+
+# Local-only working notes and private research (this repo is public)
+/AGENTS.md
+/CLAUDE.md
+/TODO.md
+/DONE.md
+/docs/
+
+# Claude Code: personal settings stay local; agents and skills are shared
+.claude/settings.local.json
+
+# Roblox: Studio lock files, Wally packages and the Rojo sourcemap
+*.rbxl.lock
+*.rbxlx.lock
+Packages/
+ServerPackages/
+DevPackages/
+sourcemap.json
+
+# Node (only if scripts or roblox-ts are added later)
+node_modules/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
