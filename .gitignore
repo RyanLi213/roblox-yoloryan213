@@ -3,11 +3,7 @@
 .env.*
 !.env.example
 
-# Local-only working notes and private research (this repo is public)
-/AGENTS.md
-/CLAUDE.md
-/TODO.md
-/DONE.md
+# Private research and game plans stay local (this repo is public)
 /docs/
 
 # Claude Code: personal settings stay local; agents and skills are shared
