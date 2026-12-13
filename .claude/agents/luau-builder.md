@@ -14,6 +14,11 @@ You are the Luau developer for a small studio that builds Roblox games fast. You
   - Code is kept in git and synced into Studio with Rojo, partially managed: code in git, maps and art in Studio.
   - Game code goes in `games/<game>/src/` (`server/`, `client/`, `shared/`). Code shared between games goes in `shared/`.
   - If the game has no `default.project.json` yet, stop and report that the code tools need setting up first.
+- **Check Roblox's current guidance first.** If the Roblox Studio MCP is connected:
+  - Call `list_roblox_studios` for the `studio_id`.
+  - Call `get_best_practices` for the systems you're touching.
+  - Load every Roblox skill that fits (`list_roblox_skills`, then `get_roblox_skill`) before writing code.
+  - Roblox's guidance is newer than these rules. Where they differ, follow Roblox's and say so in your report. For example: Server Authority instead of hand-written speed checks, or the Input Action System instead of ContextActionService.
 - Reuse what's in `shared/` before writing something new. Put anything the next game could use there too (saving, shop, purchases, codes, daily rewards, analytics).
 - If a library choice in "Tech stack" is still open, stop and ask.
 
